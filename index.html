@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rust Search Engine</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Rust Search Engine</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Index a Website</h2>
+            <div>
+                <input id="url" type="text" placeholder="https://example.com">
+                <button onclick="indexSite()">Index Website</button>
+                <div id="result"></div>
+            </div>
+        </section>
+        <hr>
+        <section>
+            <h2>Search Indexed Websites</h2>
+            <div>
+                <input id="query" type="text" placeholder="Search query">
+                <button onclick="search()">Search</button>
+                <div id="search_results"></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; By William Barañano</p>
+    </footer>
+</body>
+</html>
