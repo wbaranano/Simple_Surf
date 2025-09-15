@@ -39,8 +39,8 @@ engine
    ```
    The server will be accessible at `http://localhost:8080`.
 
-## Usage
-- Navigate to `http://localhost:8080` in your web browser to access the application.
+## Usage The best way to use the application is to run the exe file, but alternatively, you may run the Rust backend on your laptop or a server to run it as a website. 
+Navigate to `http://localhost:8080` in your web browser to access the application. Or alternatively, change the IP address to wherever your server is hosting it.
 - Use the provided API to index websites by sending a POST request to `/api/index` with a JSON body containing the URL.
 - Search indexed websites by sending a GET request to `/api/search?query=<your-query>`.
 
