@@ -1,4 +1,4 @@
-# Project Title: Website Indexer
+# Project Title: Simple Surf
 
 ## Overview
 This project is a simple web application that indexes content from various websites. It sets up a TCP server using Rust, which listens for incoming requests and serves static files or JSON data based on the request type.
